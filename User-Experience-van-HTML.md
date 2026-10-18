@@ -8,7 +8,7 @@ Voordat je kunt bepalen wat goede HTML is, moet je vooral leren wat HTML zoal ka
 
 Vandaag ga je leren wat verschillende (interactieve) HTML elementen in een browser doen.
 
-Open je code editor en maak een blanco HTML pagina in je editor, noem deze `ux.html` en sla deze op in jouw i-love-web repo. Begin met een `<h1>UX van HTML</h1>`. Schrijf daarna op het whiteboard je naam als HTML tag, zodat we kunnen beginnen. `<jad>`, `<sanne>`, `<joost>`, `<krijn>` en de tweedejaars mentoren gaan je door deze workshop heen loodsen.
+Open je code editor en maak een blanco HTML pagina in je editor, noem deze `ux.html` en sla deze op in jouw i-love-web repo. Begin met een `<h1>UX van HTML</h1>`. Schrijf daarna op het whiteboard je naam als HTML tag, zodat we kunnen beginnen. `<krijn>`, `<koop>`, `<joost>` en de tweedejaars mentoren gaan je door deze workshop heen loodsen.
 
 
 ### Links
