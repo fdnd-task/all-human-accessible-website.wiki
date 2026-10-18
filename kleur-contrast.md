@@ -20,9 +20,11 @@ Door rekening te houden met kleuren en contrast kun je ervoor zorgen dat alle me
 Een aanzienlijk deel van je bezoekers is kleurenblind en ziet kleuren misschien anders dan je hebt ontworpen. Ongeveer 10% van de mannen en bijna 2% van de vrouwen zijn kleurenblind. Zorg er daarom voor dat je naast kleuren altijd extra informatie toont om je boodschap over te brengen.
 
 De kleuren van de energielabels lopen van rood naar groen. Rood betekent hier slecht. Groen betekent goed:
+
 <img width="676" alt="" src="https://github.com/user-attachments/assets/ac5af8d3-f725-4bde-990b-57ea44a070de" />
 
 Voor mensen die kleurenblind zijn, zijn de kleuren verwarrend, dezelfde kleuren worden gebruikt voor verschillende energielabels:
+
 <img width="676" alt="" src="https://github.com/user-attachments/assets/aee501de-7c25-4fc0-a17d-34c6e26f4850" />
 
 
@@ -81,6 +83,7 @@ Schrijf een issue als je een probleem tegenkomt. Dit kan je later bespreken met 
 Teksten op een plaatje worden vaak gebruikt in webdesign. Maar je kan je misschien wel voorstellen dat het niet altijd goed te lezen is, omdat de kleurcontrasten onvoldoende zijn.
 
 <img width="1600" alt="" src="https://github.com/user-attachments/assets/2b79eb65-5622-4965-9216-8b2baf738a41" />
+
 *Door het gebruiken van een overlay of semi-transparent gradient is een tekst beter leesbaar.*
 
 ### Opdracht
