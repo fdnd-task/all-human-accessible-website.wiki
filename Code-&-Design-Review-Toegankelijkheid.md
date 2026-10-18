@@ -1,9 +1,9 @@
 Deze week heb je geleerd wat toegankelijkheid is en hoe je een toegankelijkheidstest kunt uitvoeren. 
 Daarnaast hebben we gekeken naar hoe je met HTML een goede User Experience (UX) neerzet als front-ender. In de workshop User Experience van HTML heb je geleerd hoe goede en nette HTML ervoor zorgt dat je website beter werkt voor gebruikers. 
 
-### Aanpak
+## Aanpak
 
-#### Code review toegankelijkheid
+### Code review toegankelijkheid
 
 1. Push je laatste werk van de repository all-human-accessible-website naar GitHub, publiceer je site via GitHub Pages en plaats een link bij je repo. Zorg ook dat je issues aanstaan.
 2. Lees onderstaande checklist om de code review straks mee uit te voeren.
@@ -21,13 +21,13 @@ Checklist code-review:
 4. Vorm een duo binnen jouw groep en kies twee andere duo’s waarvan jullie de code gaan reviewen. Samen bespreken jullie de code en schieten jullie issues in. Jullie geven als duo dus feedback op het werk van vier verschillende klasgenoten.
 5. Gebruik de checklist hierboven en de workshop [user-experience-van-html](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md#links) van woensdag om de code review te doen.
 
-#### Design review
+### Design review
 - Als het goed is, heb jij een iteratie gemaakt op het ontwerp van de opdrachtgever. Dit kan een geheel nieuw ontwerp zijn, een kleine aanpassing op het bestaande ontwerp of een uitbreiding van het ontwerp op een ander device (je hebt bijvoorbeeld een desktop versie ontworpen).
 - Pak jouw iteratie op het bestaande ontwerp (schetsen of Figma) en de live link van je website erbij.
 - Noteer in je notitieboekje waar jij feedback op wilt ontvangen op het gemaakte ontwerp. 
 - Ga langs bij minimaal 2 mentoren om feedback te verzamelen. Laat zien wat je had opgeschreven in je notitieboekje. Maak van de feedback issues aan in jouw repo all-human-accessible-website. 
 
-#### Bronnen
+### Bronnen
 
 - [`<a>`: The Anchor element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)
 - [Het `alt` attribuut](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt#usage_notes)
