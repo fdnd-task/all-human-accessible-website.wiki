@@ -1,5 +1,3 @@
-# User Experience van HTML
-
 Je hebt maandag gezien dat Mensen (waar deze sprint om draait) veel verschillende browsers en apparaten gebruiken. Al die browsers kunnen overweg met HTML, de standaard waar het hele Web op draait.
 
 Als frontender heb je de verantwoordelijkheid om een goede gebruikerservaring voor eindgebruikers neer te zetten. Goede HTML helpt bij die goede _User Experience (UX)_. En slechte HTML zorgt voor een slechte gebruikerservaring. Dat klinkt logisch, maar het Internet (en ook ChadGPT) staat vol met voorbeelden van slechte HTML.
