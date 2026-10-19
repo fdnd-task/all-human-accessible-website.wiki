@@ -27,7 +27,7 @@ Gebruik de checklist op [a11yproject.com/checklist](https://www.a11yproject.com/
 
 
 ## WCAG Audit
-Voor het testen van toegankelijkheid kun je een website deels automatisch testen in de browser met bijvoorbeeld de tool Lighthouse van Google. Daarnaast moet je altijd een altijd handmatige tests doen. Voor een WCAG Audit ga je zo'n test uitvoeren en documenteer je wat je hebt getest.
+Voor het testen van toegankelijkheid kun je een website deels automatisch testen in de browser met bijvoorbeeld de tool Lighthouse van Google. Daarnaast moet je ook een handmatige tests doen. Voor een WCAG Audit ga je zo'n test uitvoeren en documenteer je wat je hebt getest.
 
 ### Opdracht WCAG Audit
 Doe een WCAG audit op een bestaande website uit je eigen omgeving en rapporteer daarover. Volg de instructies van de [deeltaak WCAG Audit ](https://github.com/fdnd-task/wcag-audit). 
