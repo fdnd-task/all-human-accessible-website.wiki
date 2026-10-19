@@ -51,7 +51,7 @@ Voor het plannen van deze sprint is het handig om te weten wat er allemaal op on
 3. Schrijf met je tafel en mentor een lijst van concrete _taken_ op het whiteboard, aan de hand van het programma en de DoD's. Dit zijn waarschijnlijk nieuwe onderwerpen, waar je deze sprint meer over gaat leren.
 4. Welke taken kunnen jullie nog meer verzinnen? Schrijf deze er ook bij. Bedenk dat je met nieuwe code gaat beginnen. Welke stappen moet je daarvoor maken? (Denk aan beginnen met een prototype in HTML, een One Column Layout met wat typografie, stap voor stap responsive layouts maken, etc.)
 5. Heb je zelf nog specifieke taken voor jouw opdracht? Moet je bijvoorbeeld nog een wireframe of hifi schets maken? Schrijf deze ook op het whiteboard (met een andere kleur).
-6. Bespreek jullie plan van aanpak met een docent.
+6. Bespreek jullie plan van aanpak met een mentor.
 
 Maak hiermee nieuwe issues of items op je Project board aan voor deze sprint. Zo heb je een concrete lijst aan taken die je de komende weken op kunt pakken. Kun je al bedenken in welke volgorde je dat gaat doen?
 
