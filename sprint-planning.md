@@ -1,11 +1,10 @@
-# Sprint Planning
 <!-- Ontwerp en maak voor een opdrachtgever een website toegankelijk volgens WCAG richtlijnen. -->
 
 Je begint een project altijd met een Sprint Planning. Dan weet je wat je de komende weken gaat doen en wat er van je wordt verwacht.
 
 Bij FDND werk je 4 sprints voor dezelfde opdrachtgever. In de Sprint Planning van Sprint 3 ga je de feedback van de Sprint Review verwerken en de komende sprint plannen.
 
-### Aanpak
+## Aanpak
 <!--
 Tijdens de sprint planning gaan studenten de Sprint Review bespreken en de aankomende sprint plannen. Hier kan misschien een goede opdracht bij dat ze gaan bedenken hoe ze de opdracht verder gaan aanpakken? Plan van aanpak? (sommige opdrachten zijn best moeilijk, hoe pak je zoiets aan? Welke pagina's ga je eerst doen? Welke daarna?)
 Dan kunnen ze hun aanpak ook bespreken met een docent.
@@ -14,7 +13,7 @@ De vorige sprint heb je een website voor een opdrachtgever ontworpen en gemaakt.
 
 Eerst ga je met studenten met een verschillende opdrachtgever en een mentor de Sprint Review bespreken. Daarna ga je de opdracht van Sprint 3 plannen.
 
-#### 1. Sprint Review bespreken
+## 1. Sprint Review bespreken
 
 1. Bespreek de Sprint Review van de vorige sprint, in groepjes van drie studenten die een verschillende opdracht hebben, en een mentor.
 2. Bekijk en bespreek het door jullie gemaakte werk.
@@ -22,7 +21,7 @@ Eerst ga je met studenten met een verschillende opdrachtgever en een mentor de S
 4. Voeg de feedback van de opdrachtgever en nieuwe taken en ideeën toe aan je eigen *project board* of *issues*, als je dat tijdens de Retrospect van vorige week nog niet hebt gedaan.
 5. Bespreek ook de sitemap die je eerder hebt gemaakt, en bedenk aan welke pagina je deze sprint wilt werken. Ga je door met dezelfde, of ga je iets anders oppakken en daar feedback op verzamelen?
 
-#### 2. Sprint 3 plannen
+## 2. Sprint 3 plannen
 
 <!-- 
 Aankomende sprint plannen en projectboard, sprint review afspreken en bedenken wat je wil gaan laten zien. 
