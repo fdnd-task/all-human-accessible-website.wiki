@@ -18,7 +18,7 @@ Deze leertaak wordt behandeld in Sprint 3.
 Er worden verschillende workshops aangeboden:
 
 - [Sprint Planning](https://github.com/fdnd-task/all-human-accessible-website/wiki/sprint-planning)
-- [WCAG Audit](https://github.com/fdnd-task/wcag-audit/)
+- [WCAG Audit](https://github.com/fdnd-task/all-human-accessible-website/wiki/wcag-audit)
 - [User Experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/wiki/user-experience-van-html)
 - [Code & Design review toegankelijkheid](https://github.com/fdnd-task/all-human-accessible-website/wiki/code-&-design-review-toegankelijkheid)
 - [Kleur en Contrast](https://github.com/fdnd-task/all-human-accessible-website/wiki/kleur-contrast)
