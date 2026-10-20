@@ -2,7 +2,7 @@ Je hebt maandag gezien dat Mensen (waar deze sprint om draait) veel verschillend
 
 Als frontender heb je de verantwoordelijkheid om een goede gebruikerservaring voor eindgebruikers neer te zetten. Goede HTML helpt bij die goede _User Experience (UX)_. En slechte HTML zorgt voor een slechte gebruikerservaring. Dat klinkt logisch, maar het Internet (en ook ChadGPT) staat vol met voorbeelden van slechte HTML.
 
-### Aanpak
+## Aanpak
 
 Voordat je kunt bepalen wat goede HTML is, moet je vooral leren wat HTML zoal kan. En welke functionaliteiten je van de browser gratis krijgt, als je de juiste HTML elementen kiest.
 
@@ -11,13 +11,13 @@ Vandaag ga je leren wat verschillende (interactieve) HTML elementen in een brows
 Open je code editor en maak een blanco HTML pagina in je editor, noem deze `ux.html` en sla deze op in jouw i-love-web repo. Begin met een `<h1>UX van HTML</h1>`. Schrijf daarna op het whiteboard je naam als HTML tag, zodat we kunnen beginnen. `<krijn>`, `<koop>`, `<joost>` en de tweedejaars mentoren gaan je door deze workshop heen loodsen.
 
 
-### Links
+## Links
 
 De allereerste browser ooit, zo'n 30 jaar geleden, kon al met links (_anchors_, `<a href="...">`) overweg. Sindsdien is er alleen maar leuk spul bijgekomen in HTML.
 
 Maak een eerste subkop in je HTML document, `<h2 id="links">Links</h2>`. Schrijf daaronder een simpele link naar dezelfde pagina, `<a href="ux.html">UX van HTML</a>`, push je werk naar GitHub Pages, en open de pagina in een willekeurige browser.
 
-#### Oefeningen
+### Oefeningen
 
 - Onderzoek met je tafel welke functionaliteiten _verschillende browsers_ je geven bij zo'n link. Gebruik je rechtermuisknop, doe een _long tap_ op je telefoon, gebruik de Shift-, Control-, Command-, Option- en Alt-toetsen (of een combinatie van die toetsen) bij het klikken op die link.
 
@@ -35,7 +35,7 @@ Maak een eerste subkop in je HTML document, `<h2 id="links">Links</h2>`. Schrijf
 
 Met zoiets simpels als een link kun je al alle kanten op. <!-- Hrhr --> Wil je de eindgebruiker dus de mogelijkheid geven om ergens _heen_ te gaan, gebruik dan een `<a>` (_anchor_).
 
-#### Bronnen
+### Bronnen
 
 - [`<a>`: The Anchor element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)
 - [Het `href` attribuut](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#href)
@@ -43,7 +43,7 @@ Met zoiets simpels als een link kun je al alle kanten op. <!-- Hrhr --> Wil je d
 - [Het `target` attribuut](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#target)
 
 
-### Afbeeldingen
+## Afbeeldingen
 
 Door foto's, logo's en andere afbeeldingen toe te voegen in HTML, maken we het meteen ingewikkeld. Niet iedere browser kan namelijk de afbeeldingen downloaden, en niet ieder _mens_ kan überhaupt _zien_. In HTML willen we met die gebruikerservaring ook rekening houden.
 
@@ -51,7 +51,7 @@ Voeg in jouw `ux.html` de volgende subkop toe, `<h2 id="afbeeldingen">Afbeelding
 
 De afbeelding kan nog niet gedownload worden, dus de browser tekent hier ook geen pixels.
 
-#### Oefeningen
+### Oefeningen
 
 - Voeg het _attribuut_ `alt="UX van HTML"` toe aan de `<img>` tag, en bekijk het in je browser. Wat werkt beter als de afbeelding niet getoond kan worden?
 
@@ -61,14 +61,14 @@ De afbeelding kan nog niet gedownload worden, dus de browser tekent hier ook gee
 
 Nu weet je waarom je altijd na moet denken over de inhoud van je `alt` attributen, en waarom dat bijvoorbeeld in Lighthouse en de WCAG richtlijnen langskomt. De context van een afbeelding is relevant bij het schrijven van een `alt` attribuut.
 
-#### Bronnen
+### Bronnen
 
 - [`<img>`: The Image Embed element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
 - [Een beslisboom voor je `alt` attribuut](https://www.w3.org/WAI/tutorials/images/decision-tree/)
 - [Requirements for providing text to act as an alternative for images @ de HTML specificatie (geavanceerd)](https://html.spec.whatwg.org/dev/images.html#:~:text=4.8.4.3%20Requirements%20for%20providing%20text%20to%20act%20as%20an%20alternative%20for%20images)
 
 
-### Labels
+## Labels
 
 Bij het maken van formulieren, voor bijvoorbeeld filters of zoekvelden, kun je verschillende invoervelden gebruiken. Denk aan een lijst met _checkboxes_ of _radio buttons_. Voor formulieren hangt een goede UX onder andere af van goede _labels_.
 
@@ -116,7 +116,7 @@ Probeer dit eens:
 
 Al iets beter, maar de UX van deze HTML is nog steeds verschrikkelijk. Lighthouse klaagt er ook over als je het test. WCAG audit niet gehaald.. Helaas..
 
-#### Oefeningen
+### Oefeningen
 
 - Commit en Push je code naar GitHub Pages, en doe een Lighthouse Accessibility test op de HTML met input en labels. Krijg je ook deze melding te zien in je test?
 
@@ -184,24 +184,24 @@ Zonder labels is het voor _iedereen_ ontoegankelijk en onbruikbaar, omdat je gee
 
 - Wrap je naam en `<a>` in een `<label>` tag op het whiteboard, als je klaar bent met deze oefeningen. Check de pro-tip hieronder als je aan het wachten bent.
 
-#### Bronnen
+### Bronnen
 
 - [`<label>`: The Label element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label)
 - [`<fieldset>`: The Field Set element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset)
 - Pro-tip voor het werken met HTML: [Multiple selections (multi-cursor) @ VS Code](https://code.visualstudio.com/docs/editor/codebasics#_multiple-selections-multicursor) & [Multi-cursor code editing: An animated introduction](https://alexharri.com/blog/multi-cursor-code-editing-animated-introduction)
 
 
-### Headings
+## Headings
 
 Door je content een goede heading structuur te geven, zorg je dat bijvoorbeeld _Inhoudsopgaves_ automatisch gemaakt kunnen worden. Sommige browsers en tools bieden deze functionaliteit aan eindgebruikers.
 
-#### Onderzoek
+### Onderzoek
 
 - Onderzoek met je tafel hoe je de huidige heading structuur van je UX pagina kunt laten zien of voorlezen door een tool. Gebruik hiervoor bijvoorbeeld de screen reader die je geïnstalleerd hebt voor de WCAG Audit deeltaak, zoek een browser extensie die een “table of contents” of “document outline” kan weergeven, of installeer een browser zoals Polypane.
 
 - Zet een `<h1>` op het whiteboard als jullie klaar zijn.
 
-#### Bronnen
+### Bronnen
 
 - [`<h1>`–`<h6>`: The HTML Section Heading elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements)
 - [Bronnen WCAG Audit deeltaak](https://github.com/fdnd-task/wcag-audit/blob/main/docs/INSTRUCTIONS.md#bronnen-handmatige-tests)
@@ -210,7 +210,7 @@ Door je content een goede heading structuur te geven, zorg je dat bijvoorbeeld _
 - [Gebruik de tools binnen Polypane om de toegankelijkheid en bruikbaarheid te testen](https://polypane.app/) (gratis voor studenten, via de [GitHub Student Developer Pack](https://polypane.app/github-students/))
 
 
-### Details
+## Details
 
 Soms wil je een deel van de informatie op een pagina verbergen en die details pas later tonen. Misschien maak je wel een lijst met Veelgestelde vragen, maar wil je dat er steeds maar één vraag openstaat.
 
@@ -252,7 +252,7 @@ Dit patroon noemen we vaak een _accordeon_, en heeft te maken met _progressive d
 
 - Schrijf een `<summary>` element op het whiteboard als jullie klaar zijn.
 
-#### Bronnen
+### Bronnen
 
 - [`<details>`: The Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
 - [Het `open` attribuut](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details#open)
@@ -260,7 +260,7 @@ Dit patroon noemen we vaak een _accordeon_, en heeft te maken met _progressive d
 - [Using & Styling the Details Element](https://css-tricks.com/using-styling-the-details-element/)
 
 
-### Popups
+## Popups
 
 Zoek op het Internet hoe je een popup kunt maken met HTML, CSS en JS. Je gaat ook hier weer verschillende oplossingen vinden.
 
@@ -294,7 +294,7 @@ dialog::backdrop {
 
 Dankjewel CSS.
 
-#### Bronnen
+### Bronnen
 
 - [`<dialog>`: The Dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog)
 - [Het `open` attribuut](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog#open)
@@ -302,7 +302,7 @@ Dankjewel CSS.
 - [De `::backdrop` selector in CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/::backdrop)
 
 
-### Hoe nu verder?
+## Hoe nu verder?
 
 Je hebt gezien dat HTML je veel biedt als _basislaag_. En met CSS als _extra laag_ kun je dit er vaak ook nog _mooi_ uit laten zien. Dit noemen we _Progressive Enhancement_: zoek de _simpelste_ techniek om iets voor elkaar te krijgen, en verrijk die pas daarna. HTML heeft meer dan 100 elementen, allemaal met hun eigen ingebouwde UX.
 
