@@ -304,9 +304,9 @@ Dankjewel CSS.
 
 ## Hoe nu verder?
 
-Je hebt gezien dat HTML je veel biedt als _basislaag_. En met CSS als _extra laag_ kun je dit er daarna _mooi_ uit laten zien. Dit noemen we _Progressive Enhancement_: zoek eerst de _simpelste_ techniek om iets voor elkaar te krijgen, en _enhance_ die daarna met CSS, en zonodig daarna met JS. HTML heeft meer dan 100 elementen, allemaal met hun eigen ingebouwde UX.
+Je hebt gezien dat HTML je veel biedt als _basislaag_. En met CSS als _extra laag_ kun je dit er daarna _mooi_ uit laten zien. Dit noemen we _Progressive Enhancement_: zoek eerst de _simpelste_ techniek om iets voor elkaar te krijgen in HTML, en _enhance_ die daarna met CSS en JS. HTML heeft meer dan 100 elementen, allemaal met hun eigen ingebouwde UX.
 
-👉 Bekijk de HTML van je opdracht en vergelijk dit met wat je in deze workshop hebt geleerd over links, afbeeldingen, labels, headings, details, en popups. Pas de HTML waar nodig aan, of maak een issue als je dit later gaat doen.
+👉 Bekijk de HTML van je opdracht en vergelijk dit met wat je in deze workshop hebt geleerd over links, afbeeldingen, labels, headings, details, en popups. Pas de HTML waar nodig aan, of schrijf een issue als je dit later gaat doen.
 
 👉 Ga daarna door met de issues uit je project board, en pas toe wat je de afgelopen dagen hebt geleerd over HTML en Toegankelijkheid. Misschien moet je hele stukken opnieuw schrijven door wat je hebt geleerd, maar dat is helemaal prima.
 
