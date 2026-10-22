@@ -3,7 +3,7 @@ Daarnaast hebben we gekeken naar hoe je met HTML een goede User Experience (UX) 
 
 ### Aanpak
 
-Vandaag krijg je feedback op jouw code en leer je gestructureerd review te doen op de code van een ander, je krijgt feedback op je (Figma) design, en ga je een vraag stellen. 
+Vandaag krijg je feedback op jouw code en leer je een gestructureerd review te doen op de code van een ander, je krijgt feedback op je (Figma) design, en ga je een vraag stellen. 
 
 
 ## Stel een (code) vraag
