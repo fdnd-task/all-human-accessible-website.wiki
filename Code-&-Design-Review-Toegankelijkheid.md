@@ -8,7 +8,7 @@ Vandaag krijg je feedback op jouw code en leer je een gestructureerd review te d
 
 ## Stel een (code) vraag
 
-Bedenk een vraag waar een mentor je vandaag mee kan helpen. Vraag bijvoorbeeld over een moeilijk onderdeel van de website dat je nog wil maken maar waarvan je niet weet hoe je dat moet aanpakken, of misschien heb je feedback gekkeren maar weet je niet hoe je dat moet oplossen, of je hebt een debug nodig van een stuk code dat het niet goed doet. 
+Bedenk een vraag waar een mentor je vandaag mee kan helpen. Vraag bijvoorbeeld over een moeilijk onderdeel van de website dat je nog wil maken maar niet weet hoe je dat moet aanpakken, of misschien heb je feedback gekregen maar weet je niet hoe je dat moet oplossen, of je hebt een stuk code dat het niet goed doet dat je wil debuggen. 
 
 Schrijf je naam en je vraag op het whiteboard. 
 
