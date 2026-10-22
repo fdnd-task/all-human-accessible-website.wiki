@@ -4,7 +4,7 @@ Je begint een project altijd met een Sprint Planning. Dan weet je wat je de kome
 
 Bij FDND werk je 4 sprints voor dezelfde opdrachtgever. In de Sprint Planning van Sprint 3 ga je de feedback van de Sprint Review verwerken en de komende sprint plannen.
 
-## Aanpak
+### Aanpak
 <!--
 Tijdens de sprint planning gaan studenten de Sprint Review bespreken en de aankomende sprint plannen. Hier kan misschien een goede opdracht bij dat ze gaan bedenken hoe ze de opdracht verder gaan aanpakken? Plan van aanpak? (sommige opdrachten zijn best moeilijk, hoe pak je zoiets aan? Welke pagina's ga je eerst doen? Welke daarna?)
 Dan kunnen ze hun aanpak ook bespreken met een docent.
