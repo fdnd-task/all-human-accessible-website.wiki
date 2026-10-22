@@ -1,9 +1,23 @@
 Deze week heb je geleerd wat toegankelijkheid is en hoe je een toegankelijkheidstest kunt uitvoeren. 
 Daarnaast hebben we gekeken naar hoe je met HTML een goede User Experience (UX) neerzet als front-ender. In de workshop User Experience van HTML heb je geleerd hoe goede en nette HTML ervoor zorgt dat je website beter werkt voor gebruikers. 
 
-## Aanpak
+### Aanpak
 
-### Code review toegankelijkheid
+Vandaag krijg je feedback op jouw code en leer je gestructureerd review te doen op de code van een ander, je krijgt feedback op je (Figma) design, en ga je een vraag stellen. 
+
+
+## Stel een (code) vraag
+
+Bedenk een vraag waar een mentor je vandaag mee kan helpen. Vraag bijvoorbeeld over een moeilijk onderdeel van de website dat je nog wil maken maar waarvan je niet weet hoe je dat moet aanpakken, of misschien heb je feedback gekkeren maar weet je niet hoe je dat moet oplossen, of je hebt een debug nodig van een stuk code dat het niet goed doet. 
+
+Schrijf je naam en je vraag op het whiteboard. 
+
+Je gaat samen met de mentor een analyse doen van je vraag of probleem en een breakdown schets maken.
+
+
+
+
+## Code review toegankelijkheid
 
 1. Push je laatste werk van de repository all-human-accessible-website naar GitHub, publiceer je site via GitHub Pages en plaats een link bij je repo. Zorg ook dat je issues aanstaan.
 2. Lees onderstaande checklist om de code review straks mee uit te voeren.
@@ -21,13 +35,7 @@ Checklist code-review:
 4. Vorm een duo binnen jouw groep en kies twee andere duo’s waarvan jullie de code gaan reviewen. Samen bespreken jullie de code en schieten jullie issues in. Jullie geven als duo dus feedback op het werk van vier verschillende klasgenoten.
 5. Gebruik de checklist hierboven om de code review te doen.
 
-### Design review
-- Als het goed is, heb jij een iteratie gemaakt op het ontwerp van de opdrachtgever. Dit kan een geheel nieuw ontwerp zijn, een kleine aanpassing op het bestaande ontwerp of een uitbreiding van het ontwerp op een ander device (je hebt bijvoorbeeld een desktop versie ontworpen).
-- Pak jouw iteratie op het bestaande ontwerp (schetsen of Figma) en de live link van je website erbij.
-- Noteer in je notitieboekje waar jij feedback op wilt ontvangen op het gemaakte ontwerp. 
-- Ga langs bij minimaal 2 mentoren om feedback te verzamelen. Laat zien wat je had opgeschreven in je notitieboekje. Maak van de feedback issues aan in jouw repo all-human-accessible-website. 
-
-### Bronnen
+### Bronnen 
 
 - [`<a>`: The Anchor element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a)
 - [Het `alt` attribuut](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt#usage_notes)
@@ -35,3 +43,13 @@ Checklist code-review:
 - [Requirements for providing text to act as an alternative for images @ de HTML specificatie (geavanceerd)](https://html.spec.whatwg.org/dev/images.html#:~:text=4.8.4.3%20Requirements%20for%20providing%20text%20to%20act%20as%20an%20alternative%20for%20images)
 - [`<label>`: The Label element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label)
 - [`<h1>`–`<h6>`: The HTML Section Heading elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements)
+
+
+
+## Design review
+- Als het goed is, heb jij een iteratie gemaakt op het ontwerp van de opdrachtgever. Dit kan een geheel nieuw ontwerp zijn, een kleine aanpassing op het bestaande ontwerp of een uitbreiding van het ontwerp op een ander device (je hebt bijvoorbeeld een desktop versie ontworpen).
+- Pak jouw iteratie op het bestaande ontwerp (schetsen of Figma) en de live link van je website erbij.
+- Noteer in je notitieboekje waar jij feedback op wilt ontvangen op het gemaakte ontwerp. 
+- Zorg dat je feedback krijgt van je mentor. Laat zien wat je had opgeschreven in je notitieboekje. Maak van de feedback issues aan in jouw repo all-human-accessible-website. 
+
+
