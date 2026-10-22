@@ -2,7 +2,7 @@ Je hebt maandag gezien dat Mensen (waar deze sprint om draait) veel verschillend
 
 Als frontender heb je de verantwoordelijkheid om een goede gebruikerservaring voor eindgebruikers neer te zetten. Goede HTML helpt bij die goede _User Experience (UX)_. En slechte HTML zorgt voor een slechte gebruikerservaring. Dat klinkt logisch, maar het Internet (en ook ChadGPT) staat vol met voorbeelden van slechte HTML.
 
-## Aanpak
+### Aanpak
 
 Voordat je kunt bepalen wat goede HTML is, moet je vooral leren wat HTML zoal kan. En welke functionaliteiten je van de browser gratis krijgt, als je de juiste HTML elementen kiest.
 
