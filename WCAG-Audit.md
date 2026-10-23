@@ -1,4 +1,4 @@
-In deze workshop leer je over de WCAG richtlijnen en hoe je een toegankelijkheidstest doet.
+In deze workshop leer je over toegankelijkheid, de WCAG richtlijnen en hoe je een toegankelijkheidstest doet.
 
 ## Toegankelijkheid
 Toegankelijkheid op het web is belangrijk. Je website wordt bekeken door allemaal verschillende mensen, met verschillende apparaten, verschillende browses, en ze bedienen hun computers ook allemaal anders. Het is een uitdaging om je website voor iedereen toegankelijk te maken.
