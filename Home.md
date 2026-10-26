@@ -21,7 +21,7 @@ Er worden verschillende workshops aangeboden:
 - [WCAG Audit](https://github.com/fdnd-task/all-human-accessible-website/wiki/wcag-audit)
 - [User Experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/wiki/user-experience-van-html)
 - [Code & Design review toegankelijkheid](https://github.com/fdnd-task/all-human-accessible-website/wiki/code-&-design-review-toegankelijkheid)
-- [Kleur en Contrast](https://github.com/fdnd-task/all-human-accessible-website/wiki/kleur-contrast)
+- [Kleur en Contrast](https://github.com/fdnd-task/all-human-accessible-website/wiki/kleur-en-contrast)
 - [Wrap up](https://github.com/fdnd-task/all-human-accessible-website/wiki/wrap-up)
 
 ## Definition of done
