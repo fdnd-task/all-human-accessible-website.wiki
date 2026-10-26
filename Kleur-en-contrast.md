@@ -131,7 +131,7 @@ Kleurcontrast kan je testen en beoordelen met behulp van de WCAG richtlijnen.
 ### Bronnen
 
 - [WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1)
-- [The a11project - Color Contrast](https://www.a11yproject.com/checklist/#color-contrast)
+- [The A11Y Project - Color Contrast](https://www.a11yproject.com/checklist/#color-contrast)
 - [Accessible contrast ratios and A-levels explained](https://www.getstark.co/blog/accessible-contrast-ratios-and-a-levels-explained/)
 - [contrast-ratio.org](https://contrast-ratio.org/)
 
