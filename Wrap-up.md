@@ -9,7 +9,9 @@ Elke sprint ga je je werk demonstreren en overleggen met de opdrachtgever tijden
 
 De Sprint Review is geen Powerpoint presentatie. Het is de bedoeling om feedback te krijgen op het werk. Bedenk wat je donderdag wil laten zien en wat is daar nog voor nodig? Betrek de opdrachtgever bij het werk dat je aan het doen bent.
 
-Bereid de Sprint Review voor met alle studenten die dezelfde opdracht hebben. Schrijf op het whiteboard samen wat tegenviel vorige keer, of wat je gemist hebt. Bedenk ook hoe je het deze keer beter kunt gaan doen. Misschien wel door je beter voor te bereiden op de Sprint Review. In Sprint 2 heb je geleerd hoe je dat goed kunt doen. Doorloop dezelfde stappen voor een goede voorbereiding: https://github.com/fdnd-task/the-client-website/wiki/sprint-review
+Bereid de Sprint Review voor met alle studenten die dezelfde opdracht hebben. Schrijf op het whiteboard samen wat tegenviel vorige keer, of wat je gemist hebt. Bedenk ook hoe je het deze keer beter kunt gaan doen. Bekijk wat je in portflow hebt geschreven over de sprint review van sprint 2? Check je reflectie op de vorige sprint review. Kan je de sprint review t.o.v sprint 2 verbeteren?
+
+In Sprint 2 heb je geleerd hoe je dat goed kunt doen. Doorloop dezelfde stappen voor een goede voorbereiding: https://github.com/fdnd-task/the-client-website/wiki/sprint-review
 
 ## Bevindingen WCAG Audit doorvoeren in je project
 
